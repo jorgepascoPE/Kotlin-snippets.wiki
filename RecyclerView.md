@@ -3,7 +3,7 @@ If your app needs to display a scrolling list of elements based on large data se
 [Documentation](https://developer.android.com/guide/topics/ui/layout/recyclerview)
 
 ### Add Gradle dependency
-```
+```gradle
 dependencies {
     implementation 'com.android.support:recyclerview-v7:28.0.0'
 }
