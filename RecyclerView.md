@@ -1,11 +1,16 @@
-Add Gradle dependence
+# RecyclerView
+If your app needs to display a scrolling list of elements based on large data sets (or data that frequently changes), you should use RecyclerView as described on this page.
+
+[Documentation](https://developer.android.com/guide/topics/ui/layout/recyclerview)
+
+### Add Gradle dependence
 ```
 dependencies {
     implementation 'com.android.support:recyclerview-v7:28.0.0'
 }
 ```
 
-Custom Adapter
+### Custom Adapter
 ```kt
 class CustomAdapter(val context: Context, val fooArray: ArrayList<fooObject>) : RecyclerView.Adapter<CustomAdapter.ViewHolder>() {
 
@@ -34,7 +39,8 @@ class CustomAdapter(val context: Context, val fooArray: ArrayList<fooObject>) : 
     }
 }
 ```
-Activity changes
+
+### Activity changes
 ```kt
 //onMainActivity
 private fun setupAdapters() {
@@ -51,7 +57,7 @@ override fun onCreate(savedInstanceState: Bundle?) {
 }
 ```
 
-Add RecyclerView to your layout
+### Add RecyclerView to your layout
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <!-- A RecyclerView with some commonly used attributes -->
