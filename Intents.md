@@ -24,7 +24,7 @@ var fooVar2 = intent.getStringExtra("name2")
 const val BROADCAST_SOME_ACTION = "BROADCAST_SOME_ACTION"
 ```
 
-### Activity sender
+### Send
 ```kt
 import android.support.v4.content.LocalBroadcastManager
 
@@ -34,8 +34,10 @@ override fun onCreate(savedInstanceState: Bundle?){
 }
 ```
 
-### Receiver
+### Receive
 ```kt
+LocalBroadcastManager.getInstance(this).registerReceiver(userDataChangeReceiver,
+                IntentFilter(BROADCAST_USER_DATA_CHANGE))
 
 private val intentReceiver = object: BroadcastReceiver() {
   override fun onReceive(context: Context, intent: Intent ? ) {
