@@ -1,6 +1,4 @@
 ```kt
 val context = this
-message = "Error message"
-
-Toast.makeText (context, message, Toast.LENGTH_SHORT).show()
-```kt
+Toast.makeText (context, "Error message", Toast.LENGTH_SHORT).show()
+```
