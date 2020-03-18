@@ -1,12 +1,12 @@
 
-Add Volley to dependencies in Gradle
+## Add Volley to dependencies in Gradle
 ```
 dependencies {
     implementation 'com.android.volley:volley:1.1.0'
 }
 ```
 
-POST Request
+## POST Request
 ```kt
     fun registerUser(email: String, password: String, complete: (Boolean) -> Unit) {
 
@@ -34,7 +34,7 @@ POST Request
 }
 ```
 
-GET Request
+## GET Request
 ```kt
 fun getFoo(fooParameter: String, complete: (Boolean) -> Unit) {
 
