@@ -23,11 +23,14 @@ var fooVar2 = intent.getStringExtra("name2")
 ```kt
 const val BROADCAST_SOME_ACTION = "BROADCAST_SOME_ACTION"
 ```
+### Activity imports
+```kt
+import android.support.v4.content.LocalBroadcastManager
+import com.example.jorgepasco.smackapp.Utilities.BROADCAST_SOME_ACTION
+```
 
 ### Send
 ```kt
-import android.support.v4.content.LocalBroadcastManager
-
 override fun onCreate(savedInstanceState: Bundle?){
     val newIntent = Intent(BROADCAST_SOME_ACTION) // Create Intent with a given action
     LocalBroadcastManager.getInstance(context).sendBroadcast(newIntent)
