@@ -1,1 +1,1 @@
-Welcome to the Kotling-snippets wiki!
+Kotling Snippets for some basic functionality in Android.
