@@ -1,13 +1,13 @@
-```kt
-// Add Volley to dependencies in gradle
+
+Add Volley to dependencies in Gradle
+```
 dependencies {
-    ...
     implementation 'com.android.volley:volley:1.1.0'
-    ...
 }
+```
 
-
-//POST Request
+POST Request
+```kt
     fun registerUser(email: String, password: String, complete: (Boolean) -> Unit) {
 
         val jsonBody = JSONObject()
@@ -32,8 +32,10 @@ dependencies {
 
     Volley.newRequestQueue(context).add(registerRequest)
 }
+```
 
-//GET Request
+GET Request
+```kt
 fun getFoo(fooParameter: String, complete: (Boolean) -> Unit) {
 
       //for arrays
@@ -66,5 +68,6 @@ fun getFoo(fooParameter: String, complete: (Boolean) -> Unit) {
 
       Volley.newRequestQueue(context).add(fooRequest)
 }
-
 ```
+
+Recommended to use a unique request queue (Volley.newRequestQueue(context)), and host it in a singleton (or Application class)
