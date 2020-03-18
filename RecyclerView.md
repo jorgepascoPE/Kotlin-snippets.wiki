@@ -2,7 +2,7 @@ If your app needs to display a scrolling list of elements based on large data se
 
 [Documentation](https://developer.android.com/guide/topics/ui/layout/recyclerview)
 
-### Add Gradle dependence
+### Add Gradle dependency
 ```
 dependencies {
     implementation 'com.android.support:recyclerview-v7:28.0.0'
@@ -46,7 +46,7 @@ private fun setupAdapters() {
 
     fooAdapter = CustomAdapter(this, ArrayOfObjects)
     uiViewId.adapter = fooAdapter
-    //Recyclerviews need layout manager
+    //RecyclerView needs layout manager
     val layoutManager = LinearLayoutManager(this)
     uiViewId.layoutManager = layoutManager
 }
