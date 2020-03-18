@@ -1,9 +1,12 @@
-```kt
-// Add Gradle dependence
+Add Gradle dependence
+```
 dependencies {
     implementation 'com.android.support:recyclerview-v7:28.0.0'
 }
+```
 
+Custom Adapter
+```kt
 class CustomAdapter(val context: Context, val fooArray: ArrayList<fooObject>) : RecyclerView.Adapter<CustomAdapter.ViewHolder>() {
 
     override fun getItemCount(): Int {
@@ -30,8 +33,9 @@ class CustomAdapter(val context: Context, val fooArray: ArrayList<fooObject>) : 
         }
     }
 }
-
-
+```
+Activity changes
+```kt
 //onMainActivity
 private fun setupAdapters() {
 
@@ -45,4 +49,15 @@ private fun setupAdapters() {
 override fun onCreate(savedInstanceState: Bundle?) {
    setupAdapters()
 }
+```
+
+Add RecyclerView to your layout
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A RecyclerView with some commonly used attributes -->
+<android.support.v7.widget.RecyclerView
+    android:id="@+id/my_recycler_view"
+    android:scrollbars="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"/>
 ```
