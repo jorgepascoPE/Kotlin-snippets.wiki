@@ -1,4 +1,9 @@
 ```kt
+// Add Gradle dependence
+dependencies {
+    implementation 'com.android.support:recyclerview-v7:28.0.0'
+}
+
 class CustomAdapter(val context: Context, val fooArray: ArrayList<fooObject>) : RecyclerView.Adapter<CustomAdapter.ViewHolder>() {
 
     override fun getItemCount(): Int {
