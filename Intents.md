@@ -3,16 +3,19 @@ An intent is an abstract description of an operation to be performed. It can be 
 [Documentation](https://developer.android.com/reference/kotlin/android/content/Intent)
 
 ## Create Intent and start activity
+To create a simple intent to move from one activity to another
+### On sender
 ```kt
 var fooIntent = Intent(context, fooActivity::class.java)
+// Put information into the intent required by the receiver activity
 fooIntent.putExtra("name1", value1)
 fooIntent.putExtra("name2", value2)
+
 startActivity(fooIntent)
 ```
-
-## Get extras from intent
+### On receiver
 ```kt
-// On receiver
+// Save information received in the intent
 var fooVar = intent.getStringExtra("name1")
 var fooVar2 = intent.getStringExtra("name2")
 ```
