@@ -1,25 +1,45 @@
+An intent is an abstract description of an operation to be performed. It can be used to launch an Activity (as described on this page), to send it to any interested BroadcastReceiver components, and to communicate with a background Service.
+
+[Documentation](https://developer.android.com/reference/kotlin/android/content/Intent)
+
+## Create Intent and start activity
 ```kt
-// Create Intent and start activity
 var fooIntent = Intent(context, fooActivity::class.java)
 fooIntent.putExtra("name1", value1)
 fooIntent.putExtra("name2", value2)
 startActivity(fooIntent)
+```
 
-// Get extras from intent
+## Get extras from intent
+```kt
+// On receiver
 var fooVar = intent.getStringExtra("name1")
 var fooVar2 = intent.getStringExtra("name2")
+```
 
-// Broadcast
-val userDataChange = Intent(BROADCAST_USER_DATA_CHANGE)
-LocalBroadcastManager.getInstance(context).sendBroadcast(userDataChange)
+## Broadcast
 
-// Broadcast receiver
-private val userDataChangeReceiver = object: BroadcastReceiver() {
+### On Constants.kt
+```kt
+const val BROADCAST_SOME_ACTION = "BROADCAST_SOME_ACTION"
+```
+
+### Activity sender
+```kt
+import android.support.v4.content.LocalBroadcastManager
+
+override fun onCreate(savedInstanceState: Bundle?){
+    val newIntent = Intent(BROADCAST_SOME_ACTION) // Create Intent with a given action
+    LocalBroadcastManager.getInstance(context).sendBroadcast(newIntent)
+}
+```
+
+### Receiver
+```kt
+
+private val intentReceiver = object: BroadcastReceiver() {
   override fun onReceive(context: Context, intent: Intent ? ) {
     // Do something
   }
 }
-
-LocalBroadcastManager.getInstance(this).registerReceiver(userDataChangeReceiver,
-  IntentFilter(BROADCAST_USER_DATA_CHANGE))
 ```
