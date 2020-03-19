@@ -51,6 +51,17 @@ class App : Application() {
     }
 }
 ```
+### Android Manifest
+You should reference the new App class in your `android:name` attribute, inside the opening **application** tag of the Android Manifest, as follows:
+```xml
+<application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        android:name=".Controller.App">
+```
 ## UserDataService object
 
 ```kt
@@ -73,15 +84,5 @@ object UserDataService {
     }
 }
 ```
-## Android Manifest
-You should reference the new App class in your `android:name` attribute, inside the opening **application** tag of the Android Manifest, as follows:
-```xml
-<application
-        android:allowBackup="true"
-        android:icon="@mipmap/ic_launcher"
-        android:label="@string/app_name"
-        android:supportsRtl="true"
-        android:theme="@style/AppTheme"
-        android:name=".Controller.App">
-```
+
 
