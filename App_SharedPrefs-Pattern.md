@@ -1,4 +1,4 @@
-The App/SharedPreference is an Android Pattern for handling and persisting data in an application. It's particularly useful for apps that require login or persistent objects, like messages or channels.
+The App/SharedPreference is an Android pattern for handling and persisting data in an application. It's particularly useful for apps that require login or persistent objects, like messages or channels.
 
 This methodology uses a nested application to store the data. In this page we are going to overview the process to setup a Chat application to work with this pattern.
 
