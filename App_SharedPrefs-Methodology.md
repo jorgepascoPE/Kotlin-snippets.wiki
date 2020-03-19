@@ -1,4 +1,4 @@
-The App/SharedPreference is a methodology for handling and persisting data in an application. It's particularly useful for apps that require login, persistent objects, like messages or channels, etc.
+The App/SharedPreference is a methodology for handling and persisting data in an application. It's particularly useful for apps that require login or persistent objects, like messages or channels.
 
 This methodology uses a nested application to store the data. In this page we are going to overview the process to setup the methodology for a Chat application.
 
