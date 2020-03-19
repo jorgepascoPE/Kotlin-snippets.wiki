@@ -1,6 +1,17 @@
 The App/SharedPreference is a methodology for handling and persisting data in an application. It's particularly useful for apps that require login or persistent objects, like messages or channels.
 
 This methodology uses a nested application to store the data. In this page we are going to overview the process to setup the methodology for a Chat application.
+## Android Manifest
+You should reference the App class in your `android:name` attribute, inside the opening **application** tag of the Android Manifest, as follows:
+```xml
+<application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        android:name=".Controller.App">
+```
 
 ## SharedPrefs
 ```kt
